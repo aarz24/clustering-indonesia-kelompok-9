@@ -1,0 +1,39 @@
+provinsi,uhh_tahun,hls_tahun,rls_tahun,pengeluaran_ribu_rp,cluster
+Aceh,73.2,14.39,9.64,10811,2
+Sumatera Utara,73.9,13.49,9.93,11460,2
+Sumatera Barat,74.37,14.3,9.44,11718,2
+Riau,74.41,13.42,9.43,11857,2
+Jambi,74.06,13.14,8.9,11621,2
+Sumatera Selatan,74.26,12.64,8.57,12015,2
+Bengkulu,73.31,13.75,9.04,11733,2
+Lampung,74.39,12.78,8.36,11258,2
+Kepulauan Bangka Belitung,74.12,12.49,8.33,13667,2
+Kepulauan Riau,75.12,13.27,10.5,15573,3
+DKI Jakarta,75.99,13.51,11.49,19953,3
+Jawa Barat,75.16,12.8,8.87,12157,2
+Jawa Tengah,74.91,12.86,8.02,12276,2
+DI Yogyakarta,75.36,15.7,9.92,15361,3
+Jawa Timur,75.07,13.43,8.28,12852,2
+Banten,74.97,13.1,9.23,13097,2
+Bali,75.1,13.62,9.54,14920,3
+Nusa Tenggara Barat,72.25,13.98,7.87,11606,1
+Nusa Tenggara Timur,71.83,13.23,8.02,8534,1
+Kalimantan Barat,73.94,12.68,7.78,10321,2
+Kalimantan Tengah,73.73,12.77,8.81,12303,2
+Kalimantan Selatan,74.18,12.87,8.62,13399,2
+Kalimantan Timur,74.94,14.03,10.02,13793,3
+Kalimantan Utara,73.57,13.21,9.35,10197,2
+Sulawesi Utara,74.08,12.97,9.84,11998,2
+Sulawesi Tengah,70.84,13.34,9.04,10536,1
+Sulawesi Selatan,73.83,13.55,8.86,12275,2
+Sulawesi Tenggara,71.88,13.71,9.42,10606,1
+Gorontalo,70.73,13.17,8.29,11539,1
+Sulawesi Barat,71.03,12.89,8.15,10208,1
+Maluku,70.68,14.09,10.26,9684,1
+Maluku Utara,71.05,13.75,9.37,9320,1
+Papua Barat,68.47,13.17,7.86,8805,1
+Papua Barat Daya,70.02,13.88,8.39,8733,1
+Papua,70.47,13.72,9.82,11037,1
+Papua Selatan,68.46,12.67,8.38,9756,1
+Papua Tengah,68.18,9.63,6.12,7809,0
+Papua Pegunungan,67.39,9.97,4.21,5707,0

@@ -1,0 +1,5 @@
+cluster,jumlah_provinsi,persentase,uhh_tahun_mean,uhh_tahun_min,uhh_tahun_max,hls_tahun_mean,hls_tahun_min,hls_tahun_max,rls_tahun_mean,rls_tahun_min,rls_tahun_max,pengeluaran_ribu_rp_mean,pengeluaran_ribu_rp_min,pengeluaran_ribu_rp_max
+0,2,5.26,67.78,67.39,68.18,9.8,9.63,9.97,5.17,4.21,6.12,6758.0,5707.0,7809.0
+1,12,31.58,70.64,68.46,72.25,13.47,12.67,14.09,8.74,7.86,10.26,10030.33,8534.0,11606.0
+2,19,50.0,74.18,73.2,75.16,13.19,12.49,14.39,8.91,7.78,9.93,11948.16,10197.0,13667.0
+3,5,13.16,75.3,74.94,75.99,14.03,13.27,15.7,10.29,9.54,11.49,15920.0,13793.0,19953.0

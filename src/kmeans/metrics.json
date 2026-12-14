@@ -1,0 +1,38 @@
+{
+  "input_path": "data\\processed\\indonesia_cluster.csv",
+  "n_samples": 38,
+  "features": [
+    "uhh_tahun",
+    "hls_tahun",
+    "rls_tahun",
+    "pengeluaran_ribu_rp"
+  ],
+  "scaler": "StandardScaler",
+  "scaler_mean": [
+    72.875,
+    13.2097,
+    8.8413,
+    11591.9737
+  ],
+  "scaler_scale": [
+    2.2708,
+    1.0082,
+    1.2115,
+    2430.8202
+  ],
+  "random_state": 42,
+  "n_init": 20,
+  "chosen_k": 4,
+  "inertia": 36.534,
+  "silhouette_score": 0.3818,
+  "pca_explained_variance_pct": [
+    71.32,
+    18.47
+  ],
+  "cluster_sizes": {
+    "0": 2,
+    "1": 12,
+    "2": 19,
+    "3": 5
+  }
+}
